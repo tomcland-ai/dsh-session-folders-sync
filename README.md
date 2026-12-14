@@ -48,7 +48,18 @@
 - 文件系统操作在 Windows 下不区分大小写；仅大小写变化的改名会通过临时中间名完成。
 - 首次安装/启用时，已有会话会被视为待同步差异，确认后才会批量创建/改名对应文件夹；选择「暂不处理」后本次运行不会再建，下次启动重新提示。
 
-## 安装
+## 获取与安装
+
+- GitHub 仓库：<https://github.com/tomcland-ai/dsh-session-folders-sync>
+- 插件市场索引：<https://tomcland-ai.github.io/dsh-session-folders-sync/index.json>
+
+### 通过插件市场（发现）
+
+1. 在 DSH 的 **插件 → 实验性插件** 下启用「自定义插件索引」；
+2. 打开 **插件 → 发现 → 添加索引源**，填入上面的索引 URL；
+3. 搜索「会话文件夹」，安装并启用。
+
+### 本地目录
 
 1. 在 DSH 的 **插件 → 添加插件** 中选择本目录；
 2. 或让 Agent 调用 `plugin_manager` 的 `install_bundle` 并传入本目录的绝对路径；
@@ -62,4 +73,5 @@
 | `client.js` | 浏览器半区：`shell.overlay` 确认弹窗与操作提示 |
 | `config.json` | 固化规则 |
 | `cordis.patch.yml` | 组合包补丁 |
+| `docs/index.json` | 插件市场索引（由 GitHub Pages 托管） |
 | `locale/*.json`、`icon.svg` | 插件管理器显示信息与图标 |
