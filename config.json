@@ -1,0 +1,12 @@
+{
+  "archivePrefix": "已归档_",
+  "suffixStart": 2,
+  "defaultSessionName": "新会话",
+  "creatorPreset": "cordis",
+  "creatorCodeDirectory": "DIY_plugins",
+  "creatorTempDirectory": "DIY_plugins_tmp",
+  "storageDirectory": "session-folders",
+  "startupSync": true,
+  "renameRetries": 3,
+  "renameRetryDelayMs": 300
+}

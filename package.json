@@ -1,0 +1,57 @@
+{
+  "name": "dsh-session-folders-sync",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "每个会话在工作目录下拥有独立文件夹，名称随会话标题同步：自动创建、改名、归档前缀、fork 与取消归档数字后缀、启动差异汇总确认。",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "config.json",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.2"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "session-folders"
+  ],
+  "author": "tomcland-ai",
+  "homepage": "https://github.com/tomcland-ai/dsh-session-folders-sync#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tomcland-ai/dsh-session-folders-sync.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tomcland-ai/dsh-session-folders-sync/issues"
+  }
+}

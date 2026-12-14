@@ -1,0 +1,5 @@
+# 会话文件夹：宿主半区负责会话文件夹的创建、改名、归档与启动同步；
+# 浏览器半区负责启动同步确认弹窗与操作提示。
+- insert:
+    - id: session-folders
+      name: 'dsh-session-folders-sync'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session folders",
+    "description": "Every session gets an independent folder in its own working directory, named after the session and kept in sync: auto-created, renamed when the title changes, fork children get a _2/_3 numeric suffix, archived folders get the prefix 已归档_, and unarchiving restores the name (renaming both the session and folder with a numeric suffix on conflict). Failed renames retry 3 times before notifying. On each DSH launch the plugin compares sessions and folders and asks before syncing. Creator-mode sessions live under DIY_plugins with mirrored scratch directories under DIY_plugins_tmp. Rules are fixed in the plugin's config.json."
+  }
+}
